@@ -16,7 +16,8 @@ exports.registerRoute = (hookName, args, cb) => {
     req.params.letter = req.params[0];
     const letter = req.params.letter.toLowerCase();
     let pads = await padManager.listAllPads();
-    pads = pads.padIDs;
+    // Pads whose name starts with `private_` are not listed publicly.
+    pads = pads.padIDs.filter((pad) => !pad.toLowerCase().startsWith('private_'));
 
     const renderArgs = {};
 
