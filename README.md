@@ -6,6 +6,13 @@
 1. Click the letter your pad is under..
 1. Open pad..
 
+## Private pads
+
+Pads whose name starts with `private_` (any case, e.g. `private_notes` or
+`Private_Plans`) are left out of the list. This only hides them from the
+list: anyone who knows or guesses the name can still open the pad. To keep
+a pad really private, use Etherpad's authentication or group pads instead.
+
 # License
 Apache 2
 
